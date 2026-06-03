@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Frozen Point">
+  <defs>
+    <linearGradient id="cone" x1="14" x2="50" y1="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f5c27a"/>
+      <stop offset="1" stop-color="#d58b42"/>
+    </linearGradient>
+    <linearGradient id="scoop" x1="10" x2="54" y1="10" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffd166"/>
+      <stop offset=".48" stop-color="#22b8a4"/>
+      <stop offset="1" stop-color="#e84972"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="#fffdf8"/>
+  <circle cx="32" cy="29" r="21" fill="url(#scoop)"/>
+  <circle cx="25" cy="21" r="8" fill="#fff" opacity=".72"/>
+  <path d="M22 38h20L32 58 22 38Z" fill="url(#cone)"/>
+  <path d="M25 43h14M28 49h8" stroke="#fff1c8" stroke-width="2" stroke-linecap="round" opacity=".75"/>
+</svg>
